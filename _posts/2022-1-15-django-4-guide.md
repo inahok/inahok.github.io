@@ -1,7 +1,7 @@
 ---
-title: "Самый полный гайд по Django 4" 
-tags: 
-  - python
+title: "Самый полный гайд по Django 4"
+tags:
+  - python
 ---
 
 ## Часть 1
