@@ -4,6 +4,6 @@ tags:
   - python
 ---
 
-## Часть 1
-
+```
 pip uninstall Django
+```
