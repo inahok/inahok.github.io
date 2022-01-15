@@ -6,6 +6,4 @@ tags:
 
 ## Часть 1
 
-’’’
 pip uninstall Django
-’’’
