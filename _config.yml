@@ -99,9 +99,9 @@ author:
   location         : "Somewhere"
   email            :
   links:
-    - label: "Website"
+    - label: "Telegram"
       icon: "fas fa-fw fa-link"
-      # url: "https://your-website.com"
+      url: "https://t.me/inahok"
       # url: "https://twitter.com/"
       # url: "https://facebook.com/"
     - label: "GitHub"
@@ -111,10 +111,10 @@ author:
 
 # Site Footer
 footer:
-  links:
-  - label: "Telegram"
+  links: []
+  # - label: "Telegram"
       # icon: "/assets/telegram-app.png"
-      url: "https://t.me/inahok"
+      # url: "https://t.me/inahok"
 #     - label: "Facebook"
 #       icon: "fab fa-fw fa-facebook-square"
 #       # url:
