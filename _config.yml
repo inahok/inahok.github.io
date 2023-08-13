@@ -111,10 +111,10 @@ author:
 
 # Site Footer
 footer:
-  links: []
-#     - label: "Twitter"
-#       icon: "fab fa-fw fa-twitter-square"
-#       # url:
+  links:
+  - label: "Telegram"
+      icon: "/assets/telegram-app.png"
+      url: "https://t.me/inahok"
 #     - label: "Facebook"
 #       icon: "fab fa-fw fa-facebook-square"
 #       # url:
